@@ -1,0 +1,47 @@
+<html>
+
+    <head>
+        <title>Ta7di E3dadi</title>
+        <link rel="stylesheet" href="index.css">
+        <link rel="icon" href="media/icon1.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Carter+One&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="logo">
+            <img src="media/logo.png" alt="">
+        </div>
+        <div class="container-name">
+            <div class="na1"><input type="text" class="name"></div>
+            <div class="na2"><input type="text" class="name"></div>
+            <div class="na3"><input type="text" class="name"></div>
+        </div>
+        <div class="container-in">
+            <div class="in1" id="in1">0</div>
+            <div class="in2" id="in2">0</div>
+            <div class="in3" id="in3">0</div>
+        </div>
+        <div class="container-upDown">
+            <div class="con">
+                <div class="up1" onclick="increment_fun1()">+1</div>
+                <div class="down1" onclick="decrement_fun1()">-1</div>
+            </div>
+            <div class="con">
+                <div class="up2" onclick="increment_fun2()">+1</div>
+                <div class="down2" onclick="decrement_fun2()">-1</div>
+            </div>
+            <div class="con">
+                <div class="up3" onclick="increment_fun3()">+1</div>
+                <div class="down3" onclick="decrement_fun3()">-1</div>
+            </div>
+        </div>
+        <audio id="right">
+            <source src="media/audio/right.wav" type="audio/wav">
+        </audio>
+        <audio id="wrong">
+            <source src="media/audio/Wrong.wav" type="audio/wav">
+        </audio>
+        <script src="index.js" ></script>
+    </body>
+</html>

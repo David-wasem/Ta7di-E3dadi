@@ -1,0 +1,109 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-image: url(media/background2.png);
+    background-size: cover;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+img {
+    width: 650px;
+}
+
+.container-name {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    top: 2%;
+}
+
+.container-in {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    top: 4%;
+}
+
+.container-upDown {
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    top: 5.5%;
+}
+
+.con {
+    display: flex;
+    justify-content: space-around;
+}
+
+.na1, .na2, .na3 {
+    width: 280px;
+    height: 115px;
+    background-color: #fff;
+    border-radius: 26px;
+    border: solid 8px #000;
+}
+
+.name {
+    width: inherit;
+    height: inherit;
+    border-radius: inherit;
+    border: none;
+    font-size: 50px;
+    display: flex;
+    font-family: 'Carter One';
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.in1, .in2, .in3 {
+    width: 130px;
+    height: 115px;
+    background-color: #fff;
+    border: solid 8px #000;
+    border-radius: 50%;
+    font-family: "Carter One", serif;
+    font-size: 65px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: border-color 1s ease;
+}
+
+.up1, .down1, .up2, .down2, .up3, .down3 {
+    width: 70px;
+    height: 70px;
+    background-color: #fff;
+    border-radius: 5px;
+    margin-right: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Carter One", serif;
+    font-size: 55px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.up1:hover,
+.up2:hover, 
+.up3:hover {
+    background-color: #00ff00;
+    color: #fff;
+}
+
+.down1:hover,
+.down2:hover, 
+.down3:hover {
+    background-color: #ff0000;
+    color: #fff;
+}
